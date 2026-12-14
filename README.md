@@ -1,5 +1,7 @@
 # Liyano Homepage
 
+**Live-Vorschau:** https://mt0726haw.github.io/liyano-homepage/
+
 Statische Homepage für **Liyano – Ideen für euren Alltag**: personalisierte Digitalprodukte und Lasercut Produkte aus Holz und Acryl.
 
 - `index.html` – die komplette Seite (HTML + CSS, keine Build-Schritte)
